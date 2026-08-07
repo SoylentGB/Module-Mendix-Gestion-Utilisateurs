@@ -1,5 +1,19 @@
 # Module Mendix Gestion des Utilisateurs, Rôles et Autorisations
 
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Domain Model](docs/01-domain-model.md) | Entités, attributs, associations, énumérations |
+| [Microflows](docs/02-microflows.md) | Logique métier détaillée de chaque microflow |
+| [Workflow](docs/03-workflow.md) | Spécification du workflow d'approbation natif Mendix |
+| [Pages & UI](docs/04-pages-ui.md) | Description de chaque page et composant UI |
+| [Security](docs/05-security.md) | Rôles, entity access rules, bonnes pratiques |
+| [REST Integration](docs/06-rest-integration.md) | Intégrations RH, Entra ID, API exposées |
+| [Implementation Guide](docs/07-implementation-guide.md) | Guide pas-à-pas d'implémentation dans Studio Pro |
+
+---
+
 ## Overview
 
 Le module **Gestion des Utilisateurs, Rôles et Autorisations** fournit un processus complet de gestion des demandes d'accès basé sur un workflow d'approbation.
